@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:workshop_4sim2_2526/home/details.dart';
+import 'package:workshop_4sim2_2526/home/register.dart';
 
 import 'product_details.dart';
 
@@ -13,11 +15,14 @@ class Home extends StatelessWidget {
       ),
       body: Column(
         children: [
-          ProductDetails("assets/images/dmc5.jpg", "Devil May Cry 5", 200),
-          ProductDetails("assets/images/fifa.jpg", "FIFA 22", 100),
-          ProductDetails("assets/images/re8.jpg", "Resident Evil VIII", 200),
-          ProductDetails("assets/images/rdr2.jpg", "RDR 2", 150),
-          ProductDetails("assets/images/nfs.jpg", "Need For Speed Heat", 100),
+          //ProductDetails("assets/images/dmc5.jpg", "Devil May Cry 5", 200),
+          //ProductDetails("assets/images/fifa.jpg", "FIFA 22", 100),
+        // ProductDetails("assets/images/re8.jpg", "Resident Evil VIII", 200),
+         //ProductDetails("assets/images/rdr2.jpg", "RDR 2", 150),
+         // ProductDetails("assets/images/nfs.jpg", "Need For Speed Heat", 100),
+
+          //Register("assets/images/dmc5.jpg"),
+         Details("assets/images/dmc5.jpg", 200),
         ],
       ),
     );
